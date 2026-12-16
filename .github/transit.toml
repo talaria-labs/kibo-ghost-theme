@@ -1,4 +1,4 @@
-# Gate policy of the transit promotion (RomainNicault/transit-promote).
+# Gate policy of the transit promotion (talaria-labs/transit-promote).
 allowed_paths = [
   "\\.gitignore", "LICENSE", "README\\.md", "package\\.json", "gulpfile\\.js", "[a-z0-9-]+\\.hbs",
   "partials/(?:[a-z0-9-]+/)?[a-z0-9-]+\\.hbs", "locales/[A-Za-z-]+\\.json",

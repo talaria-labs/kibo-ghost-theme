@@ -1,7 +1,7 @@
 name: Promote
 
 # Publishes the private transit (kibo-ghost-theme-transit) on this repository
-# through the shared workflow RomainNicault/transit-promote, once its gate passes
+# through the shared workflow talaria-labs/transit-promote, once its gate passes
 # (policy: .github/transit.toml). No human approval. `.github/scripts/promote_gate.py`
 # is a copy of that gate, replayed by the deploy tool before serving a theme.
 
@@ -22,9 +22,9 @@ concurrency:
 
 jobs:
   promote:
-    uses: RomainNicault/transit-promote/.github/workflows/promote.yml@bd9662f80b63f417186cf8b57f23fd0f5da07dec
+    uses: talaria-labs/transit-promote/.github/workflows/promote.yml@117a2accb6477fda4384669b889b7e5630811181
     with:
-      transit_repo: RomainNicault/kibo-ghost-theme-transit
+      transit_repo: talaria-labs/kibo-ghost-theme-transit
       app_client_id: ${{ vars.PROMOTE_APP_CLIENT_ID }}
       require_deployed: true
       commit_title: Promote theme update
